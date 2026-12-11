@@ -1,4 +1,3 @@
-
 name: Portfolio Docker CI/CD
 
 on:
@@ -28,7 +27,7 @@ jobs:
       - name: Login to GHCR
         uses: docker/login-action@v3
         with:
-          registry: ghcr.io
+          registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
